@@ -1,0 +1,1 @@
+# learn-tegaki-hiragana-python
